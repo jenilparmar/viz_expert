@@ -1,0 +1,20 @@
+Real image: BG_00.png
+Present: 19    Absent: 2    Not in this view: 11
+
+status       stencil   pixels      std    delta  name
+----------------------------------------------------------------------------------------
+absent            30    12172     10.9     -4.4  Bolts_M8_2  (dark hole, little texture)
+absent            31    12333     13.9     -4.7  Bolts_M8_1  (dark hole, little texture)
+present            2   543870     10.8           Side cover-1  (visible structure in the real photo)
+present           32  1683406     19.0           Box  (visible structure in the real photo)
+not_in_view        1        0                    Side cover 2  (no pixels in this mask)
+not_in_view        3        0                    Large_washer-2  (no pixels in this mask)
+not_in_view        6        0                    Large_washer-5  (no pixels in this mask)
+not_in_view       10        0                    Nuts_M10_5  (no pixels in this mask)
+not_in_view       11       24                    Nuts_M10_4  (no pixels in this mask)
+not_in_view       12        0                    Nuts_M10_3  (no pixels in this mask)
+not_in_view       13        0                    Nuts_M10_2  (no pixels in this mask)
+not_in_view       18        0                    Bolts_M10_2  (no pixels in this mask)
+not_in_view       20        0                    Nuts_M8_6  (no pixels in this mask)
+not_in_view       26        0                    Bolts_M8_6  (no pixels in this mask)
+not_in_view       27        0                    Bolts_M8_5  (no pixels in this mask)

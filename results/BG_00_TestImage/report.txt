@@ -1,0 +1,17 @@
+Real image: BG_00_TestImage.png
+Present: 26    Absent: 2    Not in this view: 4
+
+status       stencil   pixels      std    delta  name
+----------------------------------------------------------------------------------------
+absent            10    23418      0.5           large_washer_1  (real patch is flat)
+absent            24    30763      1.9           hex nut style 1 gradeab_iso-7_BRep_1.021  (real patch is flat)
+present            1     4333     48.5     29.5  side_cover  (visible structure in the real photo)
+present            2  2672169     19.4           box  (visible structure in the real photo)
+present            3      358     15.5           slanted_plate  (visible structure in the real photo)
+present            4      700     10.2           small_washer_2  (visible structure in the real photo)
+present            5      531     25.3           small_washer_1  (visible structure in the real photo)
+
+not_in_view       28       18                    hex nut style 1 gradeab_iso-7_BRep_1.004  (no pixels in this mask)
+not_in_view       29        0                    hex nut style 1 gradeab_iso-7_BRep_1.001  (no pixels in this mask)
+not_in_view       30        0                    hex nut style 1 gradeab_iso-7_BRep_1.002  (no pixels in this mask)
+not_in_view       31        0                    hex nut style 1 gradeab_iso-7_BRep_1.027  (no pixels in this mask)
